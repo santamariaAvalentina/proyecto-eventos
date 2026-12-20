@@ -1,12 +1,17 @@
 {
   "name": "proyecto-eventos",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "API REST para una plataforma de eventos e invitaciones digitales",
+  "main": "src/server.js",
   "scripts": {
-    "start": "node src/server.js"
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
   },
-  "keywords": [],
+  "keywords": [
+    "eventos",
+    "invitaciones",
+    "backend"
+  ],
   "author": "",
   "license": "ISC",
   "type": "module",
