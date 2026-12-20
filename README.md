@@ -37,7 +37,7 @@ Invitaciones digitales y gestión de invitados para eventos sociales.
 
 4. Crear un archivo `.env` en la raíz del proyecto.
 
-5. Configurar las variables de entorno necesarias tomando como referencia el archivo `.env.example`.
+5. Configurar las variables de entorno tomando como referencia el archivo `.env.example`.
 
 ## Variables de entorno
 
@@ -48,7 +48,7 @@ El proyecto utiliza las siguientes variables:
 - `MONGO_URL`: dirección de conexión a MongoDB.
 - `JWT_SECRET`: clave secreta que se utilizará para la autenticación.
 
-Consultar `.env.example` para conocer las variables necesarias.
+Consultar el archivo `.env.example` para conocer las variables necesarias.
 
 ## Ejecución del servidor
 
@@ -70,6 +70,7 @@ proyecto-eventos/
 │   ├── app.js
 │   ├── server.js
 │   ├── config/
+│   │   └── .gitkeep
 │   ├── routes/
 │   │   ├── health.router.js
 │   │   ├── events.router.js
@@ -79,13 +80,18 @@ proyecto-eventos/
 │   │   ├── events.controller.js
 │   │   └── sessions.controller.js
 │   ├── services/
+│   │   └── .gitkeep
 │   ├── repositories/
+│   │   └── .gitkeep
 │   ├── dao/
+│   │   └── .gitkeep
 │   ├── models/
 │   │   ├── User.js
 │   │   └── Event.js
 │   ├── middlewares/
+│   │   └── .gitkeep
 │   └── utils/
+│       └── .gitkeep
 ├── .env.example
 ├── .gitignore
 ├── package.json
